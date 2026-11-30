@@ -1,0 +1,14 @@
+.DS_Store
+AdHoc\ Distro/
+
+# Xcode per-user state
+xcuserdata/
+*.xcuserstate
+*.xcbkptlist
+
+# Build output
+DerivedData/
+build/
+*.ipa
+*.dSYM.zip
+*.dSYM
